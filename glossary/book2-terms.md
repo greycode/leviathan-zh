@@ -142,3 +142,7 @@
 | Pithian lyre | 皮西亚里拉琴 | （首见 chunk008） |
 | lamia | 拉弥亚 | 儿童故事里的鬼怪（首见 chunk006） |
 | princepii / militii | 军士 / 列兵 | 复数，按军衔表 |
+| Bay of Yarrow | 亚罗湾 | （首见 chunk004） |
+| dress gray(s) | 灰色礼服 | 财政司礼服制服（首见 chunk004） |
+| tribute state | 朝贡国 | 亚罗王国对帝国的地位（首见 chunk009） |
+| First / Second Empire | 第一帝国 / 第二帝国 | 卡努姆帝国的历史阶段 |
