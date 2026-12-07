@@ -113,7 +113,7 @@
 | barri tree | 巴里树 | |
 | reaper-back (turtle) | 收割背龟 | |
 | precursor(s) | 前体 | 试剂原料 |
-| tincture(s) | 酊剂 | |
+| tincture(s) | 药酊 | |
 | apavitari | 保留原文 *apavitari* | 亚罗语，大不敬；正文会解释 |
 | phansi vala | 保留原文 *phansi vala* | 皮西亚语“刽子手”，正文会解释 |
 
@@ -121,3 +121,8 @@
 
 | 原文 | 译文 | 说明 |
 |---|---|---|
+| ossuary moss | 骸堂苔 | 药理司改造过的捕食性真菌，包裹保存尸体样本（首见 chunk002） |
+| hina root | 希纳根 | 温和的提神药，嚼了会把嘴和牙染黑（首见 chunk002） |
+| oyster cog(s) | 牡蛎小艇 | （首见 chunk002） |
+| Treasury bank | 财政司银行 | （首见 chunk002） |
+| Treasury delegation | 财政司代表团 | （首见 chunk002） |
