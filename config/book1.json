@@ -1,0 +1,111 @@
+{
+  "_comment": "第一册《染毒之杯》(The Tainted Cup, Del Rey 2024 EPUB, ISBN 9781984820723) 的流水线配置。新书复制一份改。",
+  "slug": "book1",
+  "source_title": "The Tainted Cup",
+
+  "chunking": {
+    "skip": ["cvi", "tp", "inlinetoc", "map", "map-sup", "p001", "p002", "p003", "p004", "p005", "generatedNavDoc"],
+    "groups": {
+      "front": ["fsq", "cop", "adc"],
+      "back": ["ded", "ack", "ata", "next-reads.xhtml"]
+    },
+    "leading_groups": ["front"],
+    "trailing_groups": ["back"],
+    "target_bytes": 19000,
+    "split_threshold": 22000,
+    "never_translate_markers": ["release_identifier_line", "class=\"identifier\""]
+  },
+
+  "glossary": {
+    "core": "glossary/glossary.md",
+    "filtered": []
+  },
+
+  "chunk_extra": {
+    "front": "本块是书的前置页：推荐语、版权页、作者其他作品列表。推荐语里的媒体名用中文书名号（如《出版人周刊》《图书馆杂志》《书单》《纽约时报》），推荐人姓名音译；版权页中“美国国会图书馆在版编目数据”那一组条目、ISBN、LCCN、网址保持英文原样（输出与源文完全相同），其余版权声明译成中文。作者作品名见 glossary.md 的“作者作品”表。本块 annotation_candidates 留空。",
+    "back": "本块是书的后置页：献词、致谢、关于作者、出版社推广页。致谢中的人名音译（常见英文名用通行译法），书名用中文书名号，作者作品名见 glossary.md 的“作者作品”表。网址、邮箱保持原样。本块 annotation_candidates 留空。"
+  },
+
+  "build": {
+    "title_zh": "染毒之杯",
+    "original_title": "The Tainted Cup",
+    "creator_original": "Robert Jackson Bennett",
+    "creator_zh": "罗伯特·杰克逊·贝内特（Robert Jackson Bennett）",
+    "language": "zh-CN",
+    "description_zh": "卡努姆帝国边陲的达雷塔纳，最豪华的宅邸里死了一位帝国高官——从种种迹象看，他是被一棵从体内破胸而出的树杀死的。即便在这片疫变横行、利维坦之血催生种种怪异改造的边境，这样的死法也既骇人又不可能。受命调查此案的是安娜·多拉布拉：她的才华与她的怪癖同样出名，据说她终日蒙着眼罩，足不出户便能破解奇案。跟在她身边的，是新来的助理迪尼奥斯·科尔——一个过目不忘的“铭刻者”，也藏着自己的秘密。",
+    "notes": "assets/annotations/book1.json",
+    "chapter_heading": {
+      "pattern": "(<h2 class=\"para-cn[^\"]*\"[^>]*>(?:<span[^>]*/>)?)\\s*(?:CHAPTER|Chapter)\\s+(\\d+)\\s*(</h2>)",
+      "format": "第{cn}章"
+    },
+    "parts": {
+      "I": ["第一部", "树中人"],
+      "II": ["第二部", "决口"],
+      "III": ["第三部", "三把钥匙与十名死去的工程师"],
+      "IV": ["第四部", "地狱与权贵"],
+      "V": ["第五部", "利维坦之影"]
+    },
+    "labels": {
+      "Cover": "封面", "Title Page": "扉页", "Copyright": "版权信息", "Contents": "目录",
+      "Map": "地图", "Dedication": "献词", "Acknowledgments": "致谢",
+      "About the Author": "关于作者", "Other Titles": "作者其他作品",
+      "By Robert Jackson Bennett": "作者其他作品", "Start": "正文开始", "Praise": "推荐语",
+      "Landmarks": "导航", "Print Page List": "纸书页码", "Continued": "更多好书",
+      "Page mapping for The Tainted Cup": "《染毒之杯》纸书页码对照",
+      "Discover your next great read!": "发现下一本好书"
+    },
+    "toc_file": "Benn_9781984820723_epub3_toc_r1.xhtml",
+    "alt_replace": {
+      "alt=\"Cover for The Tainted Cup\"": "alt=\"《染毒之杯》封面\"",
+      "alt=\"Book Title, The Tainted Cup, Author, Robert Jackson Bennett, Imprint, Del Rey\"": "alt=\"书名：染毒之杯；作者：罗伯特·杰克逊·贝内特；出版：Del Rey\"",
+      "alt=\"Penguin Random House publisher logo.\"": "alt=\"企鹅兰登书屋标志\""
+    },
+    "replace_by_file": {
+      "Benn_9781984820723_epub3_map_r1.xhtml": {"alt=\"\"": "alt=\"地图\""},
+      "Benn_9781984820723_epub3_map-sup_r1.xhtml": {"alt=\"\"": "alt=\"卡努姆帝国军衔表（由高至低）：执政官、统领、准统领、指挥官、豁免官、上尉、旗手、军士、列兵\""}
+    }
+  },
+
+  "images": {
+    "font": {"dir": "/usr/share/fonts/opentype/noto/", "pattern": "NotoSerifCJK-{weight}.ttc", "index": 2},
+    "jobs": [
+      {"file": "Benn_9781984820723_epub3_004_r1.jpg", "fill": "auto", "erase": [[100, 670, -100, 870]],
+       "texts": [{"text": "树中人", "y": 690, "weight": "SemiBold", "size": 62, "spacing": 34}]},
+      {"file": "Benn_9781984820723_epub3_005_r1.jpg", "fill": "auto", "erase": [[100, 670, -100, 870]],
+       "texts": [{"text": "决口", "y": 690, "weight": "SemiBold", "size": 62, "spacing": 34}]},
+      {"file": "Benn_9781984820723_epub3_006_r1.jpg", "fill": "auto", "erase": [[100, 670, -100, 870]],
+       "texts": [{"text": "三把钥匙与", "y": 690, "weight": "SemiBold", "size": 62, "spacing": 34},
+                 {"text": "十名死去的工程师", "y": 795, "weight": "SemiBold", "size": 62, "spacing": 18}]},
+      {"file": "Benn_9781984820723_epub3_007_r1.jpg", "fill": "auto", "erase": [[100, 670, -100, 870]],
+       "texts": [{"text": "地狱与权贵", "y": 690, "weight": "SemiBold", "size": 62, "spacing": 34}]},
+      {"file": "Benn_9781984820723_epub3_008_r1.jpg", "fill": "auto", "erase": [[100, 670, -100, 870]],
+       "texts": [{"text": "利维坦之影", "y": 690, "weight": "SemiBold", "size": 62, "spacing": 34}]},
+      {"file": "9781984820723_title_page.jpg", "fill": "auto",
+       "erase": [[250, 400, -250, 880], [250, 1020, -250, 1460]],
+       "texts": [
+         {"text": "染毒之杯", "y": 520, "weight": "Medium", "size": 128, "spacing": 46, "color": [15, 15, 15]},
+         {"text": "利维坦之影 · 卷一", "y": 1030, "weight": "Regular", "size": 46, "spacing": 14},
+         {"text": "罗伯特·杰克逊·贝内特", "y": 1290, "weight": "Regular", "size": 58, "spacing": 12},
+         {"text": "著", "y": 1385, "weight": "Regular", "size": 42, "spacing": 0, "color": [60, 60, 60]}
+       ]},
+      {"file": "003_Benn_9781984820709_all_art_r1.jpg", "fill": [255, 255, 255],
+       "erase": [[60, 55, -60, 360]],
+       "texts": [
+         {"text": "伟大神圣的卡努姆帝国", "y": 62, "weight": "Medium", "size": 56, "spacing": 10},
+         {"text": "军衔表", "y": 160, "weight": "SemiBold", "size": 72, "spacing": 40},
+         {"text": "（由高至低）", "y": 268, "weight": "Regular", "size": 44, "spacing": 4, "color": [40, 40, 40]}
+       ],
+       "boxes": [
+         {"rows": [410, 549], "cols": [260, 1130], "text": "执政官", "size": 64},
+         {"rows": [633, 771], "cols": [260, 1130], "text": "统领", "size": 60},
+         {"rows": [871, 1006], "cols": [260, 1130], "text": "准统领", "size": 58},
+         {"rows": [1104, 1229], "cols": [260, 1130], "text": "指挥官", "size": 56},
+         {"rows": [1329, 1464], "cols": [260, 1130], "text": "豁免官", "size": 54},
+         {"rows": [1567, 1687], "cols": [260, 1130], "text": "上尉", "size": 52},
+         {"rows": [1798, 1922], "cols": [260, 1130], "text": "旗手", "size": 50},
+         {"rows": [2024, 2147], "cols": [260, 1130], "text": "军士", "size": 48},
+         {"rows": [2258, 2378], "cols": [260, 1130], "text": "列兵", "size": 46}
+       ]}
+    ]
+  }
+}

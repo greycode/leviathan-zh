@@ -1,0 +1,8 @@
+# 原书、译文正文和中间文件有版权，不进仓库
+*.epub
+work/
+src/
+build/
+book*/work/
+book*/src/
+__pycache__/

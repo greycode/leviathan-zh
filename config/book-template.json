@@ -1,0 +1,67 @@
+{
+  "_comment": "新书配置模板。带 TODO 的字段必须改。字段含义见 docs/01-workflow.md 第 2 步，对照 config/book1.json 填。",
+  "slug": "bookN",
+  "source_title": "TODO 原书英文书名",
+
+  "chunking": {
+    "_comment": "skip = 不含正文或纯图片的 spine id（封面、扉页图、目录页、地图、分部图片页、nav）。groups = 合并成一块的零碎前后附页。",
+    "skip": ["TODO cover id", "TODO title-page id", "TODO inline toc id", "TODO part-page ids"],
+    "groups": {
+      "front": ["TODO praise id", "TODO copyright id", "TODO also-by id"],
+      "back": ["TODO dedication id", "TODO acknowledgments id", "TODO about-author id", "TODO ads id"]
+    },
+    "leading_groups": ["front"],
+    "trailing_groups": ["back"],
+    "target_bytes": 19000,
+    "split_threshold": 22000,
+    "never_translate_markers": ["release_identifier_line", "class=\"identifier\""]
+  },
+
+  "glossary": {
+    "core": "glossary/glossary.md",
+    "filtered": ["glossary/book1-terms.md"]
+  },
+
+  "chunk_extra": {
+    "front": "本块是书的前置页：推荐语、版权页、作者其他作品列表。推荐语里的媒体名用中文书名号，推荐人姓名音译；版权页中“美国国会图书馆在版编目数据”那一组条目、ISBN、LCCN、网址保持英文原样（输出与源文完全相同），其余版权声明译成中文。作者作品名见 glossary.md 的“作者作品”表。本块 annotation_candidates 留空。",
+    "back": "本块是书的后置页：献词、致谢、关于作者、出版社推广页。致谢中的人名音译（常见英文名用通行译法），书名用中文书名号，作者作品名见 glossary.md 的“作者作品”表。网址、邮箱保持原样。本块 annotation_candidates 留空。"
+  },
+
+  "build": {
+    "title_zh": "TODO 中文书名（先查有没有官方中译本）",
+    "original_title": "TODO 原书英文书名（与 <title> 里的写法一致）",
+    "creator_original": "Robert Jackson Bennett",
+    "creator_zh": "罗伯特·杰克逊·贝内特（Robert Jackson Bennett）",
+    "language": "zh-CN",
+    "description_zh": "TODO 中文简介（翻译 OPF 里的 dc:description，避免剧透）",
+    "notes": "assets/annotations/bookN.json",
+    "chapter_heading": {
+      "pattern": "(<h2 class=\"para-cn[^\"]*\"[^>]*>(?:<span[^>]*/>)?)\\s*(?:CHAPTER|Chapter)\\s+(\\d+)\\s*(</h2>)",
+      "format": "第{cn}章"
+    },
+    "parts": {
+      "I": ["第一部", "TODO"],
+      "II": ["第二部", "TODO"]
+    },
+    "labels": {
+      "Cover": "封面", "Title Page": "扉页", "Copyright": "版权信息", "Contents": "目录",
+      "Map": "地图", "Dedication": "献词", "Acknowledgments": "致谢",
+      "About the Author": "关于作者", "Other Titles": "作者其他作品",
+      "By Robert Jackson Bennett": "作者其他作品", "Start": "正文开始", "Praise": "推荐语",
+      "Landmarks": "导航", "Print Page List": "纸书页码", "Continued": "更多好书",
+      "Page mapping for TODO": "《TODO》纸书页码对照",
+      "Discover your next great read!": "发现下一本好书"
+    },
+    "toc_file": "TODO 书内目录页的文件名（如 Benn_..._toc_r1.xhtml）",
+    "alt_replace": {
+      "alt=\"Cover for TODO\"": "alt=\"《TODO》封面\""
+    },
+    "replace_by_file": {}
+  },
+
+  "images": {
+    "font": {"dir": "/usr/share/fonts/opentype/noto/", "pattern": "NotoSerifCJK-{weight}.ttc", "index": 2},
+    "_comment": "坐标是原图像素。第一册的分部页、扉页、军衔表参数见 config/book1.json，同一出版社模板多半可以照搬，先跑一次再看图微调。",
+    "jobs": []
+  }
+}

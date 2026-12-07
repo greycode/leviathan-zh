@@ -1,0 +1,7 @@
+# 必需（make_images.py）
+pillow
+numpy
+# 可选：术语调研时找罕见词
+wordfreq
+# 可选：render_page.py 截图检查（另需 Chrome/Chromium）
+playwright

@@ -1,0 +1,86 @@
+/* zh_reading.css — 中文阅读样式微调（在原样式之后加载，只做小幅覆盖） */
+
+/* 正文：宋体为主，行距放宽，字距略松 */
+body {
+	font-family: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC", "Noto Serif SC", serif;
+	line-height: 1.8;
+	letter-spacing: 0.02em;
+	-webkit-hyphens: none;
+	hyphens: none;
+	-webkit-line-break: strict;
+	line-break: strict;
+}
+
+/* 段首缩进两个汉字；段间留一点呼吸 */
+p.para-p, p.para-p-alt, p.para-bmp {
+	text-indent: 2em;
+}
+p.para-p, p.para-p-alt, p.para-pf, p.para-pf-alt,
+p.para-sp, p.para-sp-alt, p.para-paft, p.para-paft-alt,
+p.para-bmp, p.para-bmpf, p.para-ataf, p.para-atat,
+p.para-ul, p.para-ulf, p.para-ull {
+	margin-bottom: 0.4em;
+}
+
+/* 中文不宜用伪斜体：斜体改用楷体表示强调 */
+i, .char-i, .italic, .char-first-i, .char-lang-i, .char-dcrit-i, .char-ccust1, .para-ded, .para-dedf-ded-pg, .para-acl, .para-ausig, .para-ausigf {
+	font-style: normal;
+	font-family: "Kaiti SC", "STKaiti", "KaiTi", "BiauKai", "Songti SC", serif;
+}
+
+/* 章标题 */
+h2.para-cn-chap-pg, h2.para-cn-alt-chap-pg {
+	font-size: 1.35em;
+	font-weight: bold;
+	letter-spacing: 0.25em;
+	line-height: 1.5;
+	margin-top: 1em;
+}
+.para-orn {
+	margin-bottom: 3.5em;
+}
+
+/* 推荐语、版权页等小字也放宽行距 */
+.para-fsqf, .para-fsqs, .para-crt, .para-crtf, .para-crtf-crt-pg, .para-cip, .para-cipf {
+	line-height: 1.7;
+}
+.para-fsqf { margin-top: 1.4em; }
+
+/* 目录页 */
+p.toc_chap, p.toc_part, p.toc_fm, p.toc_bm {
+	line-height: 1.7;
+}
+.toc_fm, .toc_bm {
+	font-style: normal;
+}
+
+/* ---------- 弹出式注释 ---------- */
+a.noteref {
+	text-decoration: none;
+	border: none;
+	color: #a0673b;
+	font-family: "Avenir Next", "Helvetica Neue", "PingFang SC", sans-serif;
+	font-size: 0.66em;
+	font-weight: 600;
+	font-style: normal;
+	vertical-align: super;
+	line-height: 0;
+	letter-spacing: 0;
+	padding: 0 0.08em 0 0.12em;
+}
+aside.footnote {
+	margin: 0;
+	padding: 0;
+}
+aside.footnote p.fn {
+	margin: 0;
+	text-indent: 0;
+	text-align: justify;
+	font-size: 0.92em;
+	line-height: 1.7;
+	letter-spacing: 0.02em;
+}
+aside.footnote span.fn-term {
+	font-weight: bold;
+	margin-right: 0.4em;
+}
