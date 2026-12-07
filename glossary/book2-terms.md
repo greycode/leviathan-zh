@@ -146,3 +146,26 @@
 | dress gray(s) | 灰色礼服 | 财政司礼服制服（首见 chunk004） |
 | tribute state | 朝贡国 | 亚罗王国对帝国的地位（首见 chunk009） |
 | First / Second Empire | 第一帝国 / 第二帝国 | 卡努姆帝国的历史阶段 |
+| For those who sip from the marrow | 献给啜饮骨髓之人 | 凶手留下的字条（首见 chunk015） |
+| Te siz imperiya | 保留原文 *Te siz imperiya* | 字条上的古卡努姆语，与 Sen sez imperiya 呼应 |
+| banded tooth | 纹带牙 | 登记在军官名下、用于辨认尸体的培育假牙（首见 chunk016） |
+| percolator / percolator hose(s) | 蒸吸壶 / 蒸吸壶的软管 | 吸入提神或放松蒸汽的黄铜器具（首见 chunk018） |
+| (advanced) fermentation works | （高等）发酵工场 | 药理司设施（首见 chunk018） |
+| veil / envelope（殓幕的） | 幕 / 外膜 | 殓幕外层吸收、摧毁疫变的膜 |
+| Adherents of the Sallow Fields | 枯黄原野信徒会 | 禁言、以叩击交流的修会（首见 chunk021） |
+| Histories of Forgotten Religious Orders | 《被遗忘的宗教修会史》 | （首见 chunk021） |
+| tapping / tap | 敲击 / 敲 | 格雷林的手指叩击暗号 |
+| sultur graft | 苏尔图嫁接 | 去除绿色眼染（首见 chunk020） |
+| Drop cough / cavley / irtius / jharelia | 滴咳 / 卡夫利病 / 伊尔提乌斯病 / 贾雷利亚病 | 虚构疾病（首见 chunk015） |
+| balmleaf lock | 香膏叶锁 | （首见 chunk014） |
+| Treasury weight check | 财政司称重核查 | （首见 chunk015） |
+| immunis-prificto | 豁免官统领 | （首见 chunk022） |
+| wall-walk(s) | 城墙步道 | （首见 chunk022） |
+| purple-faced man / green-faced man | 紫脸男人 / 绿脸男人 | 帕维塔尔 / 达尔希被介绍前的称呼 |
+| quiridine pellets | 奎里丁丸 | 吸除臭味的药丸（首见 chunk023） |
+| fricatrat | 浪荡货 | 马洛骂人的词（首见 chunk024） |
+| Khusabu | 库萨布 | 马洛手下的巡守，嗅觉极灵（首见 chunk025） |
+| vine-person / plant people | 藤人 | 被泰坦之血改造成植物的人形（首见 chunk025） |
+| mechanical sheath | 机关剑鞘 | 迪恩那柄剑的剑鞘（首见 chunk025） |
+| mushroom leather | 蘑菇皮 | （首见 chunk022） |
+| stone（重量单位） | 石 | |
