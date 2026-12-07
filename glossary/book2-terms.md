@@ -38,7 +38,7 @@
 | Tufwa | 图夫瓦 | 男，拉斯拉斯人，财政司银行的旗手 |
 | Klaida | 克莱达 | 男，药理司列兵，苏杰多的护卫 |
 | Torgay | 托尔盖 | 女，药理司列兵 |
-| Hajusa | 哈尤萨 | 男，老门房 |
+| Hajusa | 哈尤萨 | 男，住处的老侍者（porter） |
 | Sorgis Poskit / Madam Poskit | 索尔吉斯·波斯基特 / 波斯基特夫人 | 女，乌西尼借贷集团的人 |
 | Latha | 拉萨 | 男，走私犯给自己起的名字，意为“尸体” |
 | Dokha | 多哈 | 故事里得到誓币的仆人 |
@@ -126,3 +126,19 @@
 | oyster cog(s) | 牡蛎小艇 | （首见 chunk002） |
 | Treasury bank | 财政司银行 | （首见 chunk002） |
 | Treasury delegation | 财政司代表团 | （首见 chunk002） |
+| liability allowance(s) | 风险附加费 | 借贷合同里因风险提高还款额的条款（首见 chunk006；chunk006 曾译“风险准备金条款”，已统一） |
+| blood authorities / blood privileges | 血液权限 | 财政司人员凭血液识别身份、开启保险箱的权限（首见 chunk011） |
+| porter（住处、银行的） | 侍者 | （首见 chunk008） |
+| Treasury clerk(s) | 财政司文书 | （首见 chunk003） |
+| lodestone | 磁石 | （首见 chunk013） |
+| slide lock(s) | 滑闩 | （首见 chunk013） |
+| cultured organ | 培植器官 | 赋予财政司权限的植入器官（首见 chunk013） |
+| faithwood | 信木 | 神龛里信徒投进大锅焚烧的木料（首见 chunk010） |
+| imperial standard（语言） | 帝国通用语 | （首见 chunk010） |
+| bargefolk | 船户 | （首见 chunk007） |
+| warding graft(s) | 防疫嫁接 | （首见 chunk007） |
+| floating officer(s) | 机动官员 | 各司特别处的人员（首见 chunk007） |
+| Yarrow sprinklefoot | 亚罗洒足草 | （首见 chunk008） |
+| Pithian lyre | 皮西亚里拉琴 | （首见 chunk008） |
+| lamia | 拉弥亚 | 儿童故事里的鬼怪（首见 chunk006） |
+| princepii / militii | 军士 / 列兵 | 复数，按军衔表 |
