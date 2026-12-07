@@ -20,11 +20,17 @@
 - 米尔金离开裁判司回军团守海墙，把自己那柄带机关剑柄的剑送给了迪恩。
 - 乌哈德被捕；努西斯、约尔加尔甘、迪特卢斯已死；哈扎家族产业被没收，法娅齐可能接掌家业。
 
+第二册《一滴腐毒》背景（给译者）：
+- 迪恩仍是旗手、安娜的助理调查官，二人属于“裁判司特别处”（Iudex Special Division）。故事发生在帝国北方的亚罗谷（Yarrowdale）：运河、丛林、潮湿闷热；那里名义上仍属亚罗王国（realm of Yarrow），国王住在“上城”，王国几年后将并入帝国。药理司在海湾里的“殓幕”（the Shroud）处理利维坦尸骸。
+- 当地人的语言（亚罗语、皮西亚语）里成句出现的原文保留不译，正文通常紧接着会解释；单个的称谓词按 book2-terms 的译法。
+- 第二册新人物的译名和性别见 glossary/book2-terms.md（按分块筛选后给你）。马洛（Malo）是女性，经常爆粗口、说话直率。
+
 ## 书名、系列
 
 | 原文 | 译文 | 说明 |
 |---|---|---|
 | The Tainted Cup | 染毒之杯 | 书名，用书名号《》 |
+| A Drop of Corruption | 一滴腐毒 | 第二册书名 |
 | Shadow of the Leviathan | 利维坦之影 | 系列名 |
 | Robert Jackson Bennett | 罗伯特·杰克逊·贝内特 | 作者 |
 
@@ -32,6 +38,7 @@
 
 | 原文 | 译文 |
 |---|---|
+| The Tainted Cup / A Drop of Corruption | 《染毒之杯》/《一滴腐毒》 |
 | City of Stairs / City of Blades / City of Miracles | 《阶梯之城》/《利刃之城》/《奇迹之城》 |
 | Divine Cities Trilogy | “神圣之城”三部曲 |
 | Foundryside / Shorefall / Locklands | 《铸造之畔》/《落潮》/《锁之地》 |

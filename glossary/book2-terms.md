@@ -1,0 +1,123 @@
+# 第二册《一滴腐毒》（A Drop of Corruption）新增译名
+
+翻译前根据全文调研预先定下（专名频次、罕见词、上下文定义），各分块必须沿用。
+译者在翻译中新增、经裁定的词追加在文末“译者新增”一节。性别以原文代词为准。
+
+## 书名、分部
+
+| 原文 | 译文 | 说明 |
+|---|---|---|
+| A Drop of Corruption | 一滴腐毒 | 书名，用书名号《》 |
+| An Ana and Din Mystery | 安娜与迪恩探案 | 副标题 |
+| The Vanished Man | 失踪的人 | 第一部 |
+| And All the World a Savage Garden | 世界皆为蛮荒之园 | 第二部 |
+| The Marrow | 骨髓 | 第三部 |
+| Death in the High City | 上城之死 | 第四部 |
+| The Pale King Ascendant | 苍白之王崛起 | 第五部 |
+| Epilogue / The Watchman | 尾声 / 守望者 | |
+
+## 人物（第二册新出场）
+
+| 原文 | 译文 | 说明 |
+|---|---|---|
+| Tira Malo / Malo | 蒂拉·马洛 / 马洛 | 女，药理司旗手，亚罗谷的巡守（Warden of the Apothetikals），眼白发绿 |
+| Kulaq Thelenai / Thelenai | 库拉克·塞莱奈 / 塞莱奈 | 女，药理司准统领，亚罗谷药理司长官，殓幕的设计者 |
+| Rava Ghrelin / Ghrelin | 拉瓦·格雷林 / 格雷林 | 男，药理司豁免官，医师发酵分部 |
+| Sunus Pyktis / Pyktis | 苏努斯·皮克提斯 / 皮克提斯 | 男，药理司豁免官 |
+| Mineti Sujedo / Sujedo | 米内蒂·苏杰多 / 苏杰多 | 男，财政司豁免官，死者 |
+| Umerus Kardas / Kardas | 乌梅鲁斯·卡达斯 / 卡达斯 | 男，财政司统领，财政司代表团团长 |
+| Gorthaus | 戈尔陶斯 | 女，财政司旗手，卡达斯的助手，铭刻者 |
+| Valik | 瓦利克 | 财政司豁免官，苏杰多的同事 |
+| Danduo Darhi / Darhi | 丹杜奥·达尔希 / 达尔希 | 男，亚罗王廷的宰相（Satrap） |
+| Thale Pavitar / Pavitar | 塔勒·帕维塔尔 / 帕维塔尔 | 男，亚罗王廷的贾里（jari，类似祭司），紫脸 |
+| Camak di Lalaca / Prince Camak / Camak | 卡马克·迪·拉拉卡 / 卡马克王子 / 卡马克 | 男，亚罗王储 |
+| King Lalaca / Lalaca | 拉拉卡国王 / 拉拉卡 | 亚罗国王（王室名） |
+| Yodhi di Lalaca eh Cautha / King Yodhi | 约迪·迪·拉拉卡·埃·考萨 / 约迪国王 | 与帝国订约的先王 |
+| Sabudara | 萨布达拉 | 女，马洛手下的巡守 |
+| Tangis | 坦吉斯 | 男，库尔明人，医师军士 |
+| Tufwa | 图夫瓦 | 男，拉斯拉斯人，财政司银行的旗手 |
+| Klaida | 克莱达 | 男，药理司列兵，苏杰多的护卫 |
+| Torgay | 托尔盖 | 女，药理司列兵 |
+| Hajusa | 哈尤萨 | 男，老门房 |
+| Sorgis Poskit / Madam Poskit | 索尔吉斯·波斯基特 / 波斯基特夫人 | 女，乌西尼借贷集团的人 |
+| Latha | 拉萨 | 男，走私犯给自己起的名字，意为“尸体” |
+| Dokha | 多哈 | 故事里得到誓币的仆人 |
+| Traukta Kaukole / Kaukole | 特劳克塔·考科勒 / 考科勒 | 男，药理司军士，两年前已死 |
+| Biktas / Nepasiti / Sizeides | 比克塔斯 / 内帕西蒂 / 西泽伊德斯 | 指挥官，塞莱奈手下 |
+| Ataska Daavir / Emperor Daavir | 阿塔斯卡·达维尔 / 达维尔皇帝 | 第四任、也是末代皇帝；著有《阿塔斯卡·达维尔书信与谈话录》（The Letters and Conversations） |
+| Davingli | 达文格丽 | 女神，掌管荒野与营地 |
+
+## 地理、机构
+
+| 原文 | 译文 | 说明 |
+|---|---|---|
+| Yarrowdale | 亚罗谷 | 港城/郡，故事主舞台 |
+| Yarrow / the Yarrow / Yarrows | 亚罗 / 亚罗人 | 亚罗王国（the realm of Yarrow）、亚罗人；court of Yarrow = 亚罗王廷 |
+| Pithian / Pithians / Pithia | 皮西亚人 / 皮西亚人 / 皮西亚 | 丛林里的民族和语言；Pithian Hills = 皮西亚丘陵 |
+| High City | 上城 | 亚罗国王居住的山城；亚罗语 Prachina da Sahira（保留原文） |
+| Old Town / New Town | 老城 / 新城 | 亚罗谷的城区 |
+| Elder West | 古西境 | |
+| Great Canals | 大运河 | |
+| (Great) River Asigis | 阿西吉斯（大）河 | |
+| Spine of Sarisav | 萨里萨夫山脊 | |
+| Eastern Seas | 东海 | |
+| Midlow | 米德洛沼 | 运河漫出的沼泽丛林 |
+| Basiria | 巴西里亚 | |
+| Logirstad / Sapirdad | 洛吉尔斯塔德 / 萨皮尔达德 | 郡名 |
+| Medullaria | 梅杜拉里亚 | |
+| the Shroud | 殓幕 | 亚罗谷海湾里存放、处理利维坦尸骸的巨大绿色构造，被称作“利维坦的墓场” |
+| ossuary | 骸堂 | 药理司存放尸体的设施 |
+| Special Division | 特别处 | Iudex Special Division = 裁判司特别处；Treasury Special Division = 财政司特别处 |
+| Medikker Fermentation Division | 医师发酵分部 | |
+| Usini Lending Group | 乌西尼借贷集团 | |
+| Sapirdadi Creditor's Body | 萨皮尔达德债权机构 | 迪恩父亲欠债的那家 |
+| Order of the White Clove | 白丁香勋团 | 财政司荣誉 |
+| Imperial Taxiarkhe | 帝国税务裁判署 | |
+| Kachu clan | 卡丘帮 | 走私帮派 |
+| Fifth Empire | 第五帝国 | |
+| Fourth and Final Emperor | 第四任、也是末代皇帝 | |
+| Hajnal（月份） | 哈伊纳尔月 | |
+
+## 称谓、身份
+
+| 原文 | 译文 | 说明 |
+|---|---|---|
+| warden(s) / Warden of the Apothetikals | 巡守 / 药理司巡守 | 药理司在亚罗谷的追踪、护卫人员 |
+| Satrap | 宰相 | 亚罗王廷的总管兼首席顾问；称呼“达尔希宰相” |
+| jari | 贾里 | 亚罗王廷执掌誓约与祖先忠诚的祭司式官职 |
+| naukari | 瑙卡里 | 世袭仆从，斜体保留时用 *瑙卡里* |
+| hypokratos | 下级军官 | |
+| Your Majesty / Your Grace | 陛下 / 殿下（对王子）、阁下 | |
+| emitias / emitiasi | 感知师 | 能读出人情绪的升华者，徽章是椭圆里的梨 |
+| polytia | 同修组 | 三人一组同居同学、“合为一心”的工作小组 |
+
+## 物件、改造、动植物
+
+| 原文 | 译文 | 说明 |
+|---|---|---|
+| oathcoin(s) | 誓币 | 亚罗贵族授予的信物 |
+| blotley / blotley test | 斑蝇 / 斑蝇检测 | 吸血寄生蝇幼虫，用来检测疫变 |
+| balmleaf / balmleaf pad | 香膏叶 / 香膏叶垫 | 银行核验血样身份用 |
+| algaeoil / algaeoil cloth / algaecloth | 藻油 / 藻油布 / 藻布 | 防疫服的材料 |
+| mosscloth | 苔布 | |
+| hydricyst | 水囊舰 | 帝国第二大的远洋船 |
+| qudaydin kani | 保留原文 *qudaydin kani* | 最纯的泰坦之血 |
+| kinephage | 疾行剂 | 让人暂时高速、耐力大增的嫁接剂 |
+| kizkil mushroom | 基兹基尔菇 | 强烈致幻 |
+| tinis / katapra / dosi | 蒂尼斯 / 卡塔普拉 / 多西 | 心境稳定剂 |
+| saca berry | 萨卡莓 | |
+| kerel nut | 克雷尔果 | |
+| filyra-stone | 菲莉拉石 | 工程司调制的人造石 |
+| calcious graft(s) | 钙质嫁接 | |
+| manufactuaries | 制造坊 | |
+| barri tree | 巴里树 | |
+| reaper-back (turtle) | 收割背龟 | |
+| precursor(s) | 前体 | 试剂原料 |
+| tincture(s) | 酊剂 | |
+| apavitari | 保留原文 *apavitari* | 亚罗语，大不敬；正文会解释 |
+| phansi vala | 保留原文 *phansi vala* | 皮西亚语“刽子手”，正文会解释 |
+
+## 译者新增（每批合并后追加）
+
+| 原文 | 译文 | 说明 |
+|---|---|---|

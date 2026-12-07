@@ -1,0 +1,349 @@
+{
+  "_comment": "第二册《一滴腐毒》(A Drop of Corruption, Del Rey 2025 EPUB, ISBN 9780593723838) 的流水线配置。",
+  "slug": "book2",
+  "source_title": "A Drop of Corruption",
+  "chunking": {
+    "skip": [
+      "cvi",
+      "tp",
+      "inlinetoc",
+      "map",
+      "map1",
+      "map2",
+      "generatedNavDoc"
+    ],
+    "groups": {
+      "front": [
+        "adc",
+        "cop",
+        "ded",
+        "prf",
+        "p001",
+        "p002",
+        "p003",
+        "p004",
+        "p005",
+        "p006"
+      ],
+      "back": [
+        "ant",
+        "ata",
+        "next-reads.xhtml"
+      ]
+    },
+    "leading_groups": [
+      "front"
+    ],
+    "trailing_groups": [
+      "back"
+    ],
+    "target_bytes": 19000,
+    "split_threshold": 22000,
+    "never_translate_markers": [
+      "release_identifier_line",
+      "class=\"identifier\""
+    ]
+  },
+  "glossary": {
+    "core": "glossary/glossary.md",
+    "filtered": [
+      "glossary/book1-terms.md",
+      "glossary/book2-terms.md"
+    ]
+  },
+  "chunk_extra": {
+    "front": "本块是书的前置页和各部标题页：作者作品列表、版权页、献词、序言（Preface，是正文性质的世界观引子，按正文文风认真翻译），以及六个分部/尾声标题页。版权页中网址、ISBN、印次标识保持英文原样，其余版权声明译成中文。作者作品名见 glossary.md 的“作者作品”表（《染毒之杯》、《一滴腐毒》）。献词里的西班牙语 Mantente amable, mantente tonta. 保留原文，可在后面不加任何东西。分部标题页：罗马数字（I、II……）原样保留；部名按下列译法：The Vanished Man=失踪的人；And All the World a Savage Garden=世界皆为蛮荒之园；The Marrow=骨髓；Death in the High City=上城之死；The Pale King Ascendant=苍白之王崛起；Epilogue=尾声；The Watchman=守望者。本块 annotation_candidates 留空。",
+    "back": "本块是书的后置页：作者后记（Author’s Note，作者谈奇幻小说与专制政体，认真翻译，引用的人名书名用通行译法，如特里·普拉切特爵士、亚瑟王）、关于作者、出版社推广页。作者作品名、奖项名用通行中文译名（雨果奖、世界奇幻奖、轨迹奖、英国奇幻奖、埃德加奖、雪莉·杰克逊奖、菲利普·K.迪克奖特别表彰）。网址、邮箱保持原样。本块 annotation_candidates 留空。"
+  },
+  "build": {
+    "title_zh": "一滴腐毒",
+    "original_title": "A Drop of Corruption",
+    "creator_original": "Robert Jackson Bennett",
+    "creator_zh": "罗伯特·杰克逊·贝内特（Robert Jackson Bennett）",
+    "language": "zh-CN",
+    "description_zh": "上一桩奇案过后，迪恩·科尔与安娜·多拉布拉被派往帝国北方的亚罗谷。那里名义上仍是亚罗王国的领土，正准备并入帝国；也是药理司收殓、拆解利维坦尸骸的地方。一名前来清点王国财产的财政司官员，从门窗都有重重防护的住处凭空消失，几天后却在远处一具神秘的遗骸里重新现身。线索牵出了运河、丛林里的走私者、王廷的权谋，以及一个仿佛能像鬼魂一样穿门而过的对手。为了阻止他，安娜和迪恩必须先弄清他究竟想对帝国做什么。",
+    "notes": "assets/annotations/book2.json",
+    "chapter_heading": {
+      "pattern": "(<h2 class=\"para-cn[^\"]*\"[^>]*>(?:<span[^>]*/>)?)\\s*(?:CHAPTER|Chapter)\\s+(\\d+)\\s*(</h2>)",
+      "format": "第{cn}章"
+    },
+    "parts": {
+      "I": [
+        "第一部",
+        "失踪的人"
+      ],
+      "II": [
+        "第二部",
+        "世界皆为蛮荒之园"
+      ],
+      "III": [
+        "第三部",
+        "骨髓"
+      ],
+      "IV": [
+        "第四部",
+        "上城之死"
+      ],
+      "V": [
+        "第五部",
+        "苍白之王崛起"
+      ]
+    },
+    "labels": {
+      "Cover": "封面",
+      "Title Page": "扉页",
+      "Copyright": "版权信息",
+      "Contents": "目录",
+      "Map": "地图",
+      "Dedication": "献词",
+      "Acknowledgments": "致谢",
+      "About the Author": "关于作者",
+      "Other Titles": "作者其他作品",
+      "By Robert Jackson Bennett": "作者其他作品",
+      "Start": "正文开始",
+      "Praise": "推荐语",
+      "Landmarks": "导航",
+      "Print Page List": "纸书页码",
+      "Continued": "更多好书",
+      "Discover your next great read!": "发现下一本好书",
+      "Page mapping for A Drop of Corruption": "《一滴腐毒》纸书页码对照",
+      "Maps": "地图",
+      "Military Ranks of the Great and Holy Empire of Khanum": "伟大神圣的卡努姆帝国军衔表",
+      "Preface": "序言",
+      "Author’s Note": "作者后记",
+      "Epilogue: The Watchman": "尾声　守望者",
+      "A Drop of Corruption": "一滴腐毒"
+    },
+    "toc_file": "Benn_9780593723838_epub3_toc_r1.xhtml",
+    "alt_replace": {
+      "alt=\"Cover for A Drop of Corruption\"": "alt=\"《一滴腐毒》封面\"",
+      "alt=\"Book Title, A Drop of Corruption, Subtitle, An Ana and Din Mystery, Author, Robert Jackson Bennett, Imprint, Del Rey\"": "alt=\"书名：一滴腐毒；副标题：安娜与迪恩探案；作者：罗伯特·杰克逊·贝内特；出版：Del Rey\"",
+      "alt=\"Map of Empire of Khanum\"": "alt=\"卡努姆帝国地图\"",
+      "alt=\"Close-Up Map of the Great Canals\"": "alt=\"大运河局部地图\"",
+      "alt=\"A chart of the military ranks of the Great and Holy Empire of Khanum. In order from highest to lowest: Conzulate, Prificto, Commander-Prificto, Commander, Immunis, Captain, Signum, Princeps, and Militis.\"": "alt=\"伟大神圣的卡努姆帝国军衔表（由高至低）：执政官、统领、准统领、指挥官、豁免官、上尉、旗手、军士、列兵\"",
+      "alt=\"Penguin Random House publisher logo.\"": "alt=\"企鹅兰登书屋标志\""
+    },
+    "replace_by_file": {}
+  },
+  "images": {
+    "font": {
+      "dir": "/usr/share/fonts/opentype/noto/",
+      "pattern": "NotoSerifCJK-{weight}.ttc",
+      "index": 2
+    },
+    "jobs": [
+      {
+        "file": "003_Benn_9780593723821_all_art_r1.jpg",
+        "fill": [
+          255,
+          255,
+          255
+        ],
+        "erase": [
+          [
+            60,
+            55,
+            -60,
+            360
+          ]
+        ],
+        "texts": [
+          {
+            "text": "伟大神圣的卡努姆帝国",
+            "y": 62,
+            "weight": "Medium",
+            "size": 56,
+            "spacing": 10
+          },
+          {
+            "text": "军衔表",
+            "y": 160,
+            "weight": "SemiBold",
+            "size": 72,
+            "spacing": 40
+          },
+          {
+            "text": "（由高至低）",
+            "y": 268,
+            "weight": "Regular",
+            "size": 44,
+            "spacing": 4,
+            "color": [
+              40,
+              40,
+              40
+            ]
+          }
+        ],
+        "boxes": [
+          {
+            "rows": [
+              410,
+              549
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "执政官",
+            "size": 64
+          },
+          {
+            "rows": [
+              633,
+              771
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "统领",
+            "size": 60
+          },
+          {
+            "rows": [
+              871,
+              1006
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "准统领",
+            "size": 58
+          },
+          {
+            "rows": [
+              1104,
+              1229
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "指挥官",
+            "size": 56
+          },
+          {
+            "rows": [
+              1329,
+              1464
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "豁免官",
+            "size": 54
+          },
+          {
+            "rows": [
+              1567,
+              1687
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "上尉",
+            "size": 52
+          },
+          {
+            "rows": [
+              1798,
+              1922
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "旗手",
+            "size": 50
+          },
+          {
+            "rows": [
+              2024,
+              2147
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "军士",
+            "size": 48
+          },
+          {
+            "rows": [
+              2258,
+              2378
+            ],
+            "cols": [
+              260,
+              1130
+            ],
+            "text": "列兵",
+            "size": 46
+          }
+        ]
+      },
+      {
+        "file": "9780593723838_title_page.jpg",
+        "fill": "auto",
+        "erase": [
+          [
+            250,
+            380,
+            -250,
+            900
+          ],
+          [
+            250,
+            1080,
+            -250,
+            1440
+          ]
+        ],
+        "texts": [
+          {
+            "text": "一滴腐毒",
+            "y": 590,
+            "weight": "Medium",
+            "size": 128,
+            "spacing": 46,
+            "color": [
+              15,
+              15,
+              15
+            ]
+          },
+          {
+            "text": "安娜与迪恩探案",
+            "y": 1088,
+            "weight": "Regular",
+            "size": 44,
+            "spacing": 16
+          },
+          {
+            "text": "罗伯特·杰克逊·贝内特",
+            "y": 1260,
+            "weight": "Regular",
+            "size": 58,
+            "spacing": 12
+          },
+          {
+            "text": "著",
+            "y": 1360,
+            "weight": "Regular",
+            "size": 42,
+            "spacing": 0,
+            "color": [
+              60,
+              60,
+              60
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
