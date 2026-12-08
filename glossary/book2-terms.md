@@ -169,3 +169,30 @@
 | mechanical sheath | 机关剑鞘 | 迪恩那柄剑的剑鞘（首见 chunk025） |
 | mushroom leather | 蘑菇皮 | （首见 chunk022） |
 | stone（重量单位） | 石 | |
+| augury | 卜术 | 药理司秘密研制的心智嫁接（黑色药丸），只对算师有效，强化识别规律与预测的能力（首见 chunk033） |
+| augur(s) | 卜师 | 服用卜术的算师（首见 chunk033） |
+| apophenia | 妄联症 | 卜术的副作用（首见 chunk033） |
+| oli muk | 保留原文 *oli muk* | 骸堂苔的正式称呼（首见 chunk033） |
+| kani | 保留原文 *kani* | 泰坦之血（首见 chunk034） |
+| marrow / leviathan marrow / titan's marrow | 骨髓 / 利维坦骨髓 / 泰坦的骨髓 | 利维坦体内能分泌 kani 的海绵状骨，第三部标题“骨髓”即指此（首见 chunk033） |
+| nutrient brewery | 营养酿造厂 | （首见 chunk034） |
+| smallstone | 小石 | 重量单位（首见 chunk034） |
+| clean site | 洁净区 | 殓幕的访客管制等级（首见 chunk034） |
+| restocking ship | 补给船 | 定期进入殓幕的船（首见 chunk034） |
+| cleansing bay | 净化舱 | 殓幕的处理单元（首见 chunk035） |
+| extraction | 提取作业 | （首见 chunk035） |
+| Ta-Rath | 塔拉斯 | 拉斯拉斯郡首府（首见 chunk035） |
+| degradation diffuser / disperser | 降解扩散器 / 雾化器 | （首见 chunk031） |
+| the pale king | 苍白之王 | 卡丘帮对幕后人物的称呼；watcher of the waters = 水域的守望者（首见 chunk028） |
+| woodfolk | 林中人 | （首见 chunk028） |
+| shrine / cairn(s) | 神龛 / 石堆 | （首见 chunk029） |
+| psychopomp | 引魂人 | （首见 chunk029） |
+| Apoth holding facility | 药理司隔离设施 | （首见 chunk030） |
+| reagent-weapon | 试剂武器 | （首见 chunk027） |
+| canal rigger(s) | 运河索工 | （首见 chunk032） |
+| dress uniform / dress coat / dress cap | 礼服 / 礼服外套 / 礼帽 | 区别于财政司的 dress grays（灰色礼服） |
+| Deadly Vegetations of the Third Ring | 《第三环致命植物》 | （首见 chunk036） |
+| tarn-paste | 塔恩膏 | 封信用的膏（首见 chunk036） |
+| bairana | 保留原文 *bairana* | 皮西亚语“国王”（首见 chunk037） |
+| impostor / impersonator | 冒名者（叙述）/ 冒牌货（口语） | 假扮苏杰多的人 |
+| And all the world a savage garden, mindless and raging | 世界皆为蛮荒之园，无知无觉，狂暴肆虐 | 兽皮上的题字（首见 chunk026） |
