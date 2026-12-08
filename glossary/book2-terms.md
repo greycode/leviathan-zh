@@ -196,3 +196,27 @@
 | bairana | 保留原文 *bairana* | 皮西亚语“国王”（首见 chunk037） |
 | impostor / impersonator | 冒名者（叙述）/ 冒牌货（口语） | 假扮苏杰多的人 |
 | And all the world a savage garden, mindless and raging | 世界皆为蛮荒之园，无知无觉，狂暴肆虐 | 兽皮上的题字（首见 chunk026） |
+| Camak di Lalaca eh Divaum, tenth of my name | 卡马克·迪·拉拉卡·埃·迪瓦乌姆，同名者中第十位 | 王储信中全称（首见 chunk038） |
+| regent | 摄政 | 卡马克的身份（首见 chunk038） |
+| king's hall / great hall | 王殿 / 大殿 | 上城亚罗国王的大殿（首见 chunk039） |
+| reliquary | 圣物堂 | 王殿内停放老国王遗体、供奉历代国王像的圣所（裁定，首见 chunk039） |
+| circlet / silver circlet | 冠环 / 银冠环 | 亚罗王室额饰，银的给选定继承人，金的给国王（裁定，首见 chunk039） |
+| cubbies（墙上放国王像的） | 壁龛 | 鹰舍里的才用“格笼”（首见 chunk039） |
+| Your Majesty（对卡马克） / sir（对卡马克） | 陛下 / 殿下 | 原文对王子两种称呼并用，照译（裁定） |
+| sir（对帕维塔尔、达尔希等亚罗廷臣） | 大人 | 非帝国军官，不用“长官”（裁定） |
+| Jari Pavitar | 帕维塔尔贾里 | 头衔后置，同“达尔希宰相”（裁定） |
+| kerel poisoning | 克雷尔果中毒 / 克雷尔毒 | （首见 chunk040） |
+| eastern hall | 东厅 | 国王举行茶会的厅（首见 chunk040） |
+| saca (tea) | 萨卡茶 | 萨卡莓熬的红茶，亚罗人认为能让人更诚实（首见 chunk040） |
+| Arasinda | 阿拉辛达 | 背叛者死后游荡的冥界（首见 chunk041） |
+| Arvith leeches | 阿尔维斯水蛭 | 消炎消肿的改造小虫（首见 chunk041） |
+| preferred heir | 首选继承人 | （首见 chunk041） |
+| swampfolk | 沼泽人 | 帕维塔尔的蔑称（首见 chunk042） |
+| liaison / contact | 联络人 / 接头人 | 走私贩在王廷里的内应（首见 chunk044） |
+| Savariga | 保留原文 *Savariga* | 达尔希的亚罗语惊叹（首见 chunk044） |
+| Kesir | 凯西尔 | 宽恕之神（首见 chunk045） |
+| clerestory | 高侧廊 | （首见 chunk045） |
+| sigils of transport | 通行印符 | （首见 chunk046） |
+| Lord Prabhu di Gudia | 普拉布·迪·古迪亚老爷 | 男，亚罗贵族，马洛和多哈的旧主（首见 chunk047） |
+| soothings | 安抚剂 | 进入殓幕者用的镇定改造（首见 chunk047） |
+| mood stabilizers | 心境稳定剂 | （首见 chunk048） |
