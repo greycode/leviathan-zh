@@ -1,0 +1,398 @@
+[
+ {
+  "chunk": "chunk001.txt",
+  "name": "front",
+  "n_segs": 43,
+  "bytes": 5902
+ },
+ {
+  "chunk": "chunk002.txt",
+  "name": "c001",
+  "n_segs": 102,
+  "bytes": 22938
+ },
+ {
+  "chunk": "chunk003.txt",
+  "name": "c002",
+  "n_segs": 60,
+  "bytes": 9340
+ },
+ {
+  "chunk": "chunk004.txt",
+  "name": "c003",
+  "n_segs": 85,
+  "bytes": 17491
+ },
+ {
+  "chunk": "chunk005.txt",
+  "name": "c004",
+  "n_segs": 60,
+  "bytes": 9058
+ },
+ {
+  "chunk": "chunk006.txt",
+  "name": "c005",
+  "n_segs": 46,
+  "bytes": 8979
+ },
+ {
+  "chunk": "chunk007.txt",
+  "name": "c006",
+  "n_segs": 33,
+  "bytes": 5084
+ },
+ {
+  "chunk": "chunk008.txt",
+  "name": "c007_1",
+  "n_segs": 64,
+  "bytes": 15089
+ },
+ {
+  "chunk": "chunk009.txt",
+  "name": "c007_2",
+  "n_segs": 71,
+  "bytes": 15080
+ },
+ {
+  "chunk": "chunk010.txt",
+  "name": "c008",
+  "n_segs": 56,
+  "bytes": 13166
+ },
+ {
+  "chunk": "chunk011.txt",
+  "name": "c009",
+  "n_segs": 94,
+  "bytes": 16174
+ },
+ {
+  "chunk": "chunk012.txt",
+  "name": "c010",
+  "n_segs": 93,
+  "bytes": 17682
+ },
+ {
+  "chunk": "chunk013.txt",
+  "name": "c011",
+  "n_segs": 78,
+  "bytes": 18119
+ },
+ {
+  "chunk": "chunk014.txt",
+  "name": "c012",
+  "n_segs": 39,
+  "bytes": 7336
+ },
+ {
+  "chunk": "chunk015.txt",
+  "name": "c013",
+  "n_segs": 70,
+  "bytes": 11408
+ },
+ {
+  "chunk": "chunk016.txt",
+  "name": "c014",
+  "n_segs": 51,
+  "bytes": 10080
+ },
+ {
+  "chunk": "chunk017.txt",
+  "name": "c015",
+  "n_segs": 87,
+  "bytes": 17619
+ },
+ {
+  "chunk": "chunk018.txt",
+  "name": "c016",
+  "n_segs": 55,
+  "bytes": 13190
+ },
+ {
+  "chunk": "chunk019.txt",
+  "name": "c017",
+  "n_segs": 106,
+  "bytes": 19295
+ },
+ {
+  "chunk": "chunk020.txt",
+  "name": "c018",
+  "n_segs": 23,
+  "bytes": 4516
+ },
+ {
+  "chunk": "chunk021.txt",
+  "name": "c019",
+  "n_segs": 91,
+  "bytes": 18774
+ },
+ {
+  "chunk": "chunk022.txt",
+  "name": "c020_1",
+  "n_segs": 71,
+  "bytes": 14981
+ },
+ {
+  "chunk": "chunk023.txt",
+  "name": "c020_2",
+  "n_segs": 84,
+  "bytes": 14517
+ },
+ {
+  "chunk": "chunk024.txt",
+  "name": "c021",
+  "n_segs": 83,
+  "bytes": 16477
+ },
+ {
+  "chunk": "chunk025.txt",
+  "name": "c022",
+  "n_segs": 80,
+  "bytes": 17017
+ },
+ {
+  "chunk": "chunk026.txt",
+  "name": "c023",
+  "n_segs": 43,
+  "bytes": 8624
+ },
+ {
+  "chunk": "chunk027.txt",
+  "name": "c024",
+  "n_segs": 57,
+  "bytes": 11230
+ },
+ {
+  "chunk": "chunk028.txt",
+  "name": "c025_1",
+  "n_segs": 69,
+  "bytes": 13429
+ },
+ {
+  "chunk": "chunk029.txt",
+  "name": "c025_2",
+  "n_segs": 65,
+  "bytes": 13425
+ },
+ {
+  "chunk": "chunk030.txt",
+  "name": "c026_1",
+  "n_segs": 88,
+  "bytes": 15557
+ },
+ {
+  "chunk": "chunk031.txt",
+  "name": "c026_2",
+  "n_segs": 76,
+  "bytes": 15404
+ },
+ {
+  "chunk": "chunk032.txt",
+  "name": "c027",
+  "n_segs": 39,
+  "bytes": 8971
+ },
+ {
+  "chunk": "chunk033.txt",
+  "name": "c028",
+  "n_segs": 56,
+  "bytes": 12677
+ },
+ {
+  "chunk": "chunk034.txt",
+  "name": "c029",
+  "n_segs": 119,
+  "bytes": 20736
+ },
+ {
+  "chunk": "chunk035.txt",
+  "name": "c030_1",
+  "n_segs": 61,
+  "bytes": 16181
+ },
+ {
+  "chunk": "chunk036.txt",
+  "name": "c030_2",
+  "n_segs": 79,
+  "bytes": 16045
+ },
+ {
+  "chunk": "chunk037.txt",
+  "name": "c031",
+  "n_segs": 71,
+  "bytes": 12096
+ },
+ {
+  "chunk": "chunk038.txt",
+  "name": "c032",
+  "n_segs": 56,
+  "bytes": 11707
+ },
+ {
+  "chunk": "chunk039.txt",
+  "name": "c033",
+  "n_segs": 96,
+  "bytes": 21302
+ },
+ {
+  "chunk": "chunk040.txt",
+  "name": "c034",
+  "n_segs": 84,
+  "bytes": 17533
+ },
+ {
+  "chunk": "chunk041.txt",
+  "name": "c035",
+  "n_segs": 90,
+  "bytes": 17291
+ },
+ {
+  "chunk": "chunk042.txt",
+  "name": "c036_1",
+  "n_segs": 78,
+  "bytes": 13993
+ },
+ {
+  "chunk": "chunk043.txt",
+  "name": "c036_2",
+  "n_segs": 87,
+  "bytes": 13874
+ },
+ {
+  "chunk": "chunk044.txt",
+  "name": "c037",
+  "n_segs": 43,
+  "bytes": 10984
+ },
+ {
+  "chunk": "chunk045.txt",
+  "name": "c038",
+  "n_segs": 66,
+  "bytes": 16485
+ },
+ {
+  "chunk": "chunk046.txt",
+  "name": "c039",
+  "n_segs": 87,
+  "bytes": 17703
+ },
+ {
+  "chunk": "chunk047.txt",
+  "name": "c040",
+  "n_segs": 72,
+  "bytes": 16608
+ },
+ {
+  "chunk": "chunk048.txt",
+  "name": "c041",
+  "n_segs": 28,
+  "bytes": 6978
+ },
+ {
+  "chunk": "chunk049.txt",
+  "name": "c042",
+  "n_segs": 63,
+  "bytes": 11895
+ },
+ {
+  "chunk": "chunk050.txt",
+  "name": "c043",
+  "n_segs": 73,
+  "bytes": 16408
+ },
+ {
+  "chunk": "chunk051.txt",
+  "name": "c044",
+  "n_segs": 54,
+  "bytes": 11821
+ },
+ {
+  "chunk": "chunk052.txt",
+  "name": "c045",
+  "n_segs": 126,
+  "bytes": 22523
+ },
+ {
+  "chunk": "chunk053.txt",
+  "name": "c046_1",
+  "n_segs": 70,
+  "bytes": 12333
+ },
+ {
+  "chunk": "chunk054.txt",
+  "name": "c046_2",
+  "n_segs": 75,
+  "bytes": 11654
+ },
+ {
+  "chunk": "chunk055.txt",
+  "name": "c047",
+  "n_segs": 98,
+  "bytes": 21900
+ },
+ {
+  "chunk": "chunk056.txt",
+  "name": "c048_1",
+  "n_segs": 63,
+  "bytes": 16025
+ },
+ {
+  "chunk": "chunk057.txt",
+  "name": "c048_2",
+  "n_segs": 84,
+  "bytes": 15205
+ },
+ {
+  "chunk": "chunk058.txt",
+  "name": "c049",
+  "n_segs": 77,
+  "bytes": 14223
+ },
+ {
+  "chunk": "chunk059.txt",
+  "name": "c050",
+  "n_segs": 64,
+  "bytes": 12644
+ },
+ {
+  "chunk": "chunk060.txt",
+  "name": "c051",
+  "n_segs": 108,
+  "bytes": 23640
+ },
+ {
+  "chunk": "chunk061.txt",
+  "name": "c052_1",
+  "n_segs": 54,
+  "bytes": 13507
+ },
+ {
+  "chunk": "chunk062.txt",
+  "name": "c052_2",
+  "n_segs": 44,
+  "bytes": 11125
+ },
+ {
+  "chunk": "chunk063.txt",
+  "name": "c053",
+  "n_segs": 68,
+  "bytes": 12745
+ },
+ {
+  "chunk": "chunk064.txt",
+  "name": "c054",
+  "n_segs": 72,
+  "bytes": 13867
+ },
+ {
+  "chunk": "chunk065.txt",
+  "name": "c055",
+  "n_segs": 103,
+  "bytes": 20623
+ },
+ {
+  "chunk": "chunk066.txt",
+  "name": "back",
+  "n_segs": 22,
+  "bytes": 7023
+ }
+]
