@@ -220,3 +220,30 @@
 | Lord Prabhu di Gudia | 普拉布·迪·古迪亚老爷 | 男，亚罗贵族，马洛和多哈的旧主（首见 chunk047） |
 | soothings | 安抚剂 | 进入殓幕者用的镇定改造（首见 chunk047） |
 | mood stabilizers | 心境稳定剂 | （首见 chunk048） |
+| citadel（殓幕中心） | 堡垒 | 血肉与砖石交融的巨大建筑（裁定，首见 chunk050） |
+| sheath（殓幕的） | 外鞘 | （首见 chunk050） |
+| western transport bays | 西侧运输区 | （首见 chunk051） |
+| kyap tree blossom | 基亚普树的花瓣 | 预警骨髓封存失效（首见 chunk051） |
+| Qapqa | 卡普卡 | 阿西吉斯河畔港城（首见 chunk051） |
+| Iudex（卜师称呼迪恩） | 裁判官 | （首见 chunk052） |
+| This is known / Is this known? / This was known | 此乃已知 / 知晓否？ | 卜师的口头语（裁定） |
+| review chamber | 审视室 | （首见 chunk052） |
+| Lake of Khanum | 卡努姆湖 | （首见 chunk052） |
+| prificto-polytia | 同修组统领 | （首见 chunk053） |
+| days of remembrance | 追思日 | （首见 chunk053） |
+| fugue | 神游（状态） | 古卡努姆人调动全部官能的心智状态（首见 chunk053） |
+| self-termination | 自我终结 | （首见 chunk053） |
+| totem(s)（亚罗先祖像） | 图腾 / 木像 | （首见 chunk054） |
+| lord of the canals | 运河之主 | 与“苍白之王”并称（首见 chunk055） |
+| blotley welts | 斑蝇肿包 | （裁定，首见 chunk055） |
+| River Kanda / Bunti Road / River Tarif | 坎达河 / 本蒂路 / 塔里夫河 | 古西境（首见 chunk056、058） |
+| litter | 轿舆 / 车队 | 指马拉的轿子 / 整支运财宝的队伍（首见 chunk056） |
+| Gora / Sapida posana | 保留原文 | 皮西亚语（首见 chunk056） |
+| rocket / red rocket | 信号弹 / 红色信号弹 | flare 仍译“信号焰”（裁定） |
+| By the bloody eyes of the fates | 命运女神的血眼在上 | 马洛的起誓语（首见 chunk057） |
+| Clariphage | 醒神剂 | 提神嫁接（首见 chunk058） |
+| pretty one（萨布达拉称迪恩） | 小美人 | （首见 chunk058） |
+| eidolon | 幽魂 | （首见 chunk044） |
+| srika-bird | 斯里卡鸟 | （首见 chunk060） |
+| Thauta! | 保留原文 | （首见 chunk060） |
+| royal vault | 王室库房 | （首见 chunk061） |
